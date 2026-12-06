@@ -61,4 +61,15 @@ dependencies {
     implementation("androidx.room:room-ktx:$room_version")
     ksp ("androidx.room:room-compiler:$room_version")
 
+    // ZXing QR Code
+    implementation("com.google.zxing:core:3.5.2")
+
+    // CameraX
+    val camera_version = "1.3.3"
+    implementation("androidx.camera:camera-camera2:$camera_version")
+    implementation("androidx.camera:camera-lifecycle:$camera_version")
+    implementation("androidx.camera:camera-view:$camera_version")
+
+    // ML Kit Barcode Scanning
+    implementation("com.google.mlkit:barcode-scanning:17.2.0")
 }

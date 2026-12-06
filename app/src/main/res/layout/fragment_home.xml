@@ -113,6 +113,18 @@
                 app:layout_constraintEnd_toEndOf="parent"
                 android:layout_marginTop="20dp"/>
 
+            <!-- ✅ Button Pertemuan 13 -->
+            <Button
+                android:id="@+id/btnPertemuan13"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pertemuan 13"
+                app:backgroundTint="#9C27B0"
+                app:layout_constraintTop_toBottomOf="@id/btnPertemuan10"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="20dp"/>
+
             <!-- ✅ TextView untuk Cat Fact -->
             <TextView
                 android:id="@+id/tvCatFact"
@@ -126,7 +138,7 @@
                 android:textSize="18sp"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/btnPertemuan10" />
+                app:layout_constraintTop_toBottomOf="@id/btnPertemuan13" />
 
             <!-- ✅ Button Refresh untuk Cat Fact -->
             <Button

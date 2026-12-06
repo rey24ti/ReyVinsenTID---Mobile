@@ -22,6 +22,7 @@ import com.example.rey3tie_mobiel.Home.pertemuan_5.FifthActivity
 import com.example.rey3tie_mobiel.Home.pertemuan_6.SixthActivity
 import com.example.rey3tie_mobiel.Home.pertemuan_9.NinthActivity
 import com.example.rey3tie_mobiel.Home.pertemuan_10.TenthActivity
+import com.example.rey3tie_mobiel.Home.pertemuan_13.ThirteenthActivity
 import com.example.rey3tie_mobiel.Home.photo.PhotoAdapter // ✅ Tambahan Import untuk PhotoAdapter
 import com.example.rey3tie_mobiel.databinding.FragmentHomeBinding
 import kotlinx.coroutines.launch
@@ -76,6 +77,11 @@ class HomeFragment : Fragment() {
 
         binding.btnPertemuan10.setOnClickListener {
             val intent = Intent(requireContext(), TenthActivity::class.java)
+            startActivity(intent)
+        }
+
+        binding.btnPertemuan13.setOnClickListener {
+            val intent = Intent(requireContext(), ThirteenthActivity::class.java)
             startActivity(intent)
         }
 
